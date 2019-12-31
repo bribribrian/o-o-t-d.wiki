@@ -6,4 +6,3 @@ Welcome to the OOTD wiki!
 - Sample State Shape
 - Frontend Routes
 - Backend Routes
-- Wireframes
