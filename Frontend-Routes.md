@@ -17,7 +17,7 @@
         - `Item`
   - #### `/`
     - `Generator`
-      - `GeneratorForm`
+      - `GeneratorForm` - contains three filter dropdowns for generating a list of collections
       - `GeneratorResult` 
         - `ResultList` - filtered collection list
           - `ResultItem`
