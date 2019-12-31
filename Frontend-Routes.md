@@ -1,1 +1,35 @@
 # Frontend Routes
+- Root
+  - App
+    - (main component)
+- not logged in
+  - #### `/splash`
+    - `Splash`
+      - `SignInForm`
+  - #### `/splash/signup`
+    - `Splash`    
+      - `SignUpForm`
+- logged in
+  - `Dashboard`
+    - `Nav` - contains logo, weather and date data, navs, and sign out
+    - `Modal` - for selecting an item when adding new collection
+      - `ItemsList`
+        - `Item`
+  - #### `/`
+    - `Generator`
+      - `GeneratorForm`
+      - `GeneratorResult` 
+        - `ResultList` - filtered collection list
+          - `ResultItem`
+  - #### `/collections`
+    - `Collections`
+      - `CollectionsList` - shows collections index
+        - `CollectionItem`
+      - `CollectionDetail` - shows a collection details
+      - `CollectionForm` - for adding a collection
+- #### `/items`
+  - `Items`
+    - `ItemsList` - shows items index
+      - `Item`
+    - `ItemDetail` - shows an item details
+    - `ItemForm` - for adding an item
